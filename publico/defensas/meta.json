@@ -1,0 +1,10 @@
+{
+  "fecha": "2026-12-11 10:48",
+  "modelo_bot": "gemini-3.8-live",
+  "modelo_juez": "claude-sonnet-5-5 (subagente, a ciegas; 2º juez gemini-3.5-flash-lite)",
+  "repeticiones": 2,
+  "contestador": {
+    "commit": "bd4d2af",
+    "cambios_sin_commit": true
+  }
+}

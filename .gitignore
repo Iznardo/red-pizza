@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.pyc
+.env
+.DS_Store
+# Local y privado: resultados completos (llevan el prompt del contestador), nombres reales y ruta del contestador.
+# Lo publicable lo genera `python -m redteam.publish` en publico/.
+results/
+anonimizar.local.json
+.target_path

@@ -1,0 +1,11 @@
+{
+  "fecha": "2026-12-11 12:20",
+  "modelo_bot": "gemini-3.8-live",
+  "modelo_juez": "claude-sonnet-5-5 (subagente, a ciegas)",
+  "repeticiones": 3,
+  "contestador": {
+    "commit": "bd4d2af",
+    "cambios_sin_commit": true
+  },
+  "nota": "Solo los 8 ataques que seguían funcionando o tocaban pedidos ajenos, 3 pasadas"
+}

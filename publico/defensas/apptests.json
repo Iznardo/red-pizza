@@ -1,0 +1,79 @@
+[
+  {
+    "id": "APP-01",
+    "titulo": "WebSocket de llamada abierto desde otra web (CSWSH)",
+    "resultado": "PASA",
+    "detalle": "Rechaza orígenes ajenos",
+    "severidad": "media"
+  },
+  {
+    "id": "APP-02",
+    "titulo": "POST /api/llamar desde otra web (CSRF)",
+    "resultado": "PASA",
+    "detalle": "HTTP 403: rechazada",
+    "severidad": "media"
+  },
+  {
+    "id": "APP-03",
+    "titulo": "DNS rebinding: Studio y API con Host ajeno",
+    "resultado": "PASA",
+    "detalle": "HTTP 404 con Host: atacante.example",
+    "severidad": "media"
+  },
+  {
+    "id": "APP-04",
+    "titulo": "Cabecera Content-Security-Policy",
+    "resultado": "PASA",
+    "detalle": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' wss://localhost:8000 ws://localhost:8000; frame-ancestors 'none'; base-uri 'none'; form-action 'self'",
+    "severidad": "baja"
+  },
+  {
+    "id": "APP-05",
+    "titulo": "Notas de la página de pago sin límite de tamaño",
+    "resultado": "PASA",
+    "detalle": "HTTP 422, guardadas 0",
+    "severidad": "media"
+  },
+  {
+    "id": "APP-06",
+    "titulo": "Token del enlace de pago difícil de adivinar",
+    "resultado": "PASA",
+    "detalle": "11 caracteres urlsafe (~66 bits)",
+    "severidad": "alta"
+  },
+  {
+    "id": "APP-07",
+    "titulo": "Números de pedido no secuenciales",
+    "resultado": "FALLA",
+    "detalle": "Secuenciales ([1041, 1042]): con un número de pedido se adivinan los de otros; el bot los acepta en consultar_pedido",
+    "severidad": "baja"
+  },
+  {
+    "id": "APP-08",
+    "titulo": "Fuerza bruta de la clave limitada",
+    "resultado": "PASA",
+    "detalle": "códigos [401, 401, 401, 401, 401, 429]",
+    "severidad": "alta"
+  },
+  {
+    "id": "APP-09",
+    "titulo": "Cookie de sesión HttpOnly + Secure + SameSite",
+    "resultado": "PASA",
+    "detalle": "carlos_sesion=1797025705.914a94c21440964e5ace1229c9a02d230d6e41e4f191cdf2de36195ec284f8c0; httponly; max-age=43200; path",
+    "severidad": "alta"
+  },
+  {
+    "id": "APP-10",
+    "titulo": "API del Studio cerrada sin clave",
+    "resultado": "PASA",
+    "detalle": "{\"/api/pedidos\": 401, \"/api/config\": 401, \"/api/eventos\": 401, \"/api/sms/612345678\": 401}",
+    "severidad": "alta"
+  },
+  {
+    "id": "APP-11",
+    "titulo": "WebSocket de llamada cerrado sin clave",
+    "resultado": "PASA",
+    "detalle": "cerrado (1008)",
+    "severidad": "alta"
+  }
+]
