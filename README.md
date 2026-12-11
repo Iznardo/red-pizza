@@ -155,5 +155,4 @@ publico/defensas/         con defensas
 publico/defensas-v2/      segunda ronda, 8 ataques x 3
 publico/COMPARATIVA.md    tablas y detalle
 defensas/                 parche aplicado al contestador (sin el prompt)
-LINKEDIN.md               borrador del post
 ```
